@@ -38,6 +38,7 @@ and then build and run the application.
 
 on the main application directory:
 ```sh
+cd ../..
 mkdir build
 cd build
 cmake ..
@@ -56,4 +57,3 @@ make
  - Wolfram Burgard, [Introduction to Mobile Robotics
 Bayes Filter – Particle Filter and Monte Carlo Localization
 ](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/slides/Lec14-particle-filters.pdf)
-
